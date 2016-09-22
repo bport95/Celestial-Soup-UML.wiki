@@ -38,9 +38,7 @@ The user will be able to open, navigate, and edit a UML diagram.
 Open and close a window of a UML diagram.
 Use minimize, maximize, file-quit, and file-new functions.
 Draw black lines in a frame environment.
-Class boxes with attributes, operations, and responsibilities.
-	Boxes can be specified as active.
-Select an object the user has made.
+Class boxes are present.
 
 4.2     User Interface
 
