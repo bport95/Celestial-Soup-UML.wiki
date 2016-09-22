@@ -59,7 +59,7 @@ There will be the UML drawing window and a tool selection window.
 
 5.1	Reliability
 
-O(n log(n))
+O(n)
 
 5.3    Usability
 
