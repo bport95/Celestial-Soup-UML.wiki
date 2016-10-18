@@ -1,1 +1,1 @@
-![](http://theroomieapp.com/420/umlDiagramItr1_2.png)
+![](http://theroomieapp.com/420/uml_i2.png)
