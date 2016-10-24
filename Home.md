@@ -1,4 +1,4 @@
-Welcome to the 420blazeit wiki!
+Welcome to the Celestial Soup wiki!
 
 Quick Links:
 
