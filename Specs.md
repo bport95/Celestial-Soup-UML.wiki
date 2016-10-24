@@ -34,7 +34,7 @@ Java Swing and Java Runtime Environment
 
 4.1.1	 Overview
 
-The user will be able to open, navigate, and edit a UML diagram.
+The user will be able to open, navigate, and edit a UML diagram by drawing class boxes and line associations with the click and drag of the mouse. 
 
 4.1.2	 Feature List
 
@@ -52,28 +52,24 @@ Use text boxes to label
 
 4.2.1	Overview
 
-There will be a panel with user options that appear alongside the editor. This panel will allow users to quickly erase, select, copy, and draw different shapes.  
+There will be a panel with user options that appear alongside the editor. This panel will allow users to quickly select a box/line to move or draw a class box or association line
 
 4.2.2	Menus
 
-File and View.
+There is a file and a edit menu in this iteration.
 
 4.2.3	Windows
 
-There will be the UML drawing window and a tool selection window.
+There will be the UML drawing window and a tool selection window for easy access of switching tools. A window will pop up when a box is selected using the select option and the user double clicks inside the selected box. This window will allow users to enter text inside the box by allowing users to type in the desired text to be placed inside the box in the text entry area. Alternatively, the user can decide to not place anything inside the box by clicking the X at the top of the window.
 
 5	Non-Functional Requirements
 
-5.1	Reliability
-
-O(n)
-
 5.3    Usability
 
-Runnable on iOS, Windows, and Linux. 
+
 
 5.4	Portability
 
-Anything that runs Java can run this program. 
+This program will be able to run on a Mac machine, a Windows machine, or a Linux machine.
 
-6	Future Enhancements
+6.	Future Enhancements
